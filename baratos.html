@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKZ ZN | Baratos y Diarios</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">KICKZ<span>ZN</span></a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="nba.html" class="nav-link">NBA</a></li>
+                    <li><a href="urbano.html" class="nav-link">Urbano</a></li>
+                    <li><a href="coleccion.html" class="nav-link">Colección</a></li>
+                    <li><a href="baratos.html" class="nav-link">Baratos</a></li>
+                    <li><a href="verano.html" class="nav-link">Verano</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero" style="background-image: url('https://images.unsplash.com/photo-1514989940723-e8e51635b782?q=80&w=1600&auto=format&fit=crop');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">ESTILO SIN <span>EXCUSAS.</span></h1>
+            <p class="hero-subtitle">Porque no necesitas gastar $500 dólares para verte bien. Los verdaderos clásicos nunca mueren.</p>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO BARATOS -->
+    <section id="catalog" class="catalog section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">BUDGET <span>HEAT</span></h2>
+                <p class="section-desc">Pares accesibles que siguen teniendo el respeto absoluto de la comunidad.</p>
+            </div>
+
+            <div class="sneaker-grid">
+                
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop" alt="Converse Chuck 70" class="sneaker-img">
+                        <span class="badge">Esencial</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Converse Chuck 70</h3>
+                        <p class="sneaker-desc">Tela premium y suela un poco más alta y acolchada que las clásicas. El rey de Canvas.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$85.00</span>
+                            <a href="#modal-chuck" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" alt="Puma Suede" class="sneaker-img">
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Puma Suede Classic</h3>
+                        <p class="sneaker-desc">La elección de los B-Boys en los 80s. Ante suave y una suela extremadamente cómoda.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$70.00</span>
+                            <a href="#modal-puma" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop" alt="Reebok Club C" class="sneaker-img">
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Reebok Club C 85</h3>
+                        <p class="sneaker-desc">El tenis blanco perfecto retro de los años 80. Simple, elegante, va con cualquier pantalón.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$80.00</span>
+                            <a href="#modal-reebok" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand"><a href="index.html" class="logo">KICKZ<span>ZN</span></a></div>
+            <div class="footer-bottom"><p>&copy; 2026 KICKZ ZN.</p></div>
+        </div>
+    </footer>
+
+    <!-- MODALES BARATOS -->
+    <div id="modal-chuck" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a><div class="modal-body">
+                <div class="modal-image"><img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop"></div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Converse Chuck 70</h3><div class="modal-price">$85.00 USD</div>
+                    <p class="modal-desc">Una versión mejorada de las Chuck Taylor originales. Lona de mayor gramaje y banda protectora de caucho barnizada (en tono egret).</p>
+                    <div class="buy-options"><a href="https://www.converse.com/" target="_blank" class="btn btn-primary">Comprar en Converse</a></div>
+                </div>
+        </div></div>
+    </div>
+
+    <div id="modal-puma" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a><div class="modal-body">
+                <div class="modal-image"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop"></div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Puma Suede Classic</h3><div class="modal-price">$70.00 USD</div>
+                    <p class="modal-desc">Con sus cordones gruesos "fat laces", dominaron el hip-hop temprano en Nueva York. Ante premium que destiñe hermoso con el tiempo.</p>
+                    <div class="buy-options"><a href="https://us.puma.com/" target="_blank" class="btn btn-primary">Comprar en Puma</a></div>
+                </div>
+        </div></div>
+    </div>
+
+    <div id="modal-reebok" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a><div class="modal-body">
+                <div class="modal-image"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop"></div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Reebok Club C 85</h3><div class="modal-price">$80.00 USD</div>
+                    <p class="modal-desc">Minimalista y limpio. El forro interno de tela tipo toalla brinda gran confort. Uno de las compras calidad-precio más sólidas.</p>
+                    <div class="buy-options"><a href="https://www.reebok.com/" target="_blank" class="btn btn-primary">Comprar en Reebok</a></div>
+                </div>
+        </div></div>
+    </div>
+
+</body>
+</html>

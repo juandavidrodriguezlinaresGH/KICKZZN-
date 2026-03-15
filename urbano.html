@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKZ ZN | Estilo Urbano</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">KICKZ<span>ZN</span></a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="nba.html" class="nav-link">NBA</a></li>
+                    <li><a href="urbano.html" class="nav-link">Urbano</a></li>
+                    <li><a href="coleccion.html" class="nav-link">Colección</a></li>
+                    <li><a href="baratos.html" class="nav-link">Baratos</a></li>
+                    <li><a href="verano.html" class="nav-link">Verano</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero" style="background-image: url('https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=1600&auto=format&fit=crop');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">CALLES QUE <span>HABLAN.</span></h1>
+            <p class="hero-subtitle">El pavimento no miente. Clásicos indiscutibles que definen la cultura streetwear mundial.</p>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO URBANO -->
+    <section id="catalog" class="catalog section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">STREET <span>ESSENTIALS</span></h2>
+                <p class="section-desc">Pares que debes tener obligatoriamente en tu rotación diaria.</p>
+            </div>
+
+            <div class="sneaker-grid">
+                
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop" alt="Air Force 1" class="sneaker-img">
+                        <span class="badge">Must Have</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Nike Air Force 1 '07 Blancas</h3>
+                        <p class="sneaker-desc">La zapatilla más vendida de la historia. El lienzo en blanco de la cultura del hip-hop.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$110.00</span>
+                            <a href="#modal-af1" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop" alt="Adidas Forum Low" class="sneaker-img">
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Adidas Forum Low</h3>
+                        <p class="sneaker-desc">El velcro está de vuelta. Desde las canchas de los 80s hasta los parques de skate de hoy.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$100.00</span>
+                            <a href="#modal-forum" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" alt="Vans Old Skool" class="sneaker-img">
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Vans Old Skool</h3>
+                        <p class="sneaker-desc">La raya lateral ("Jazz Stripe") inconfundible. Grip total para tu patineta o para el asfalto.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$75.00</span>
+                            <a href="#modal-vans" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">KICKZ<span>ZN</span></a>
+                <p>"Caminamos con estilo, dejamos huella"</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KICKZ ZN.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODALES URBANO -->
+    <div id="modal-af1" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a><div class="modal-body">
+                <div class="modal-image"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop" alt="AF1"></div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Nike Air Force 1 '07 Blancas</h3><div class="modal-price">$110.00 USD</div>
+                    <p class="modal-desc">Impecables. Nunca fallan. Las Uptown siguen siendo la definición básica de verse limpio y fresco o ("crispy").</p>
+                    <div class="buy-options"><a href="https://www.nike.com/" target="_blank" class="btn btn-primary">Comprar Oficial</a></div>
+                </div>
+        </div></div>
+    </div>
+
+    <div id="modal-forum" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a><div class="modal-body">
+                <div class="modal-image"><img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop" alt="Forum Low"></div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Adidas Forum Low</h3><div class="modal-price">$100.00 USD</div>
+                    <p class="modal-desc">El estilo X-criss cross en el tobillo le da actitud. Quedan excelentes tanto con pantalones anchos de cargo, como con shorts relajados.</p>
+                    <div class="buy-options"><a href="https://www.adidas.com/" target="_blank" class="btn btn-primary">Ver en Adidas</a></div>
+                </div>
+        </div></div>
+    </div>
+
+    <div id="modal-vans" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a><div class="modal-body">
+                <div class="modal-image"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" alt="Vans Old Skool"></div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Vans Old Skool</h3><div class="modal-price">$75.00 USD</div>
+                    <p class="modal-desc">Suela Waffle vulcanizada que resiste el desgaste rudo y material de lona duradero. Es la zapatilla de batalla definitiva.</p>
+                    <div class="buy-options"><a href="https://www.vans.com/" target="_blank" class="btn btn-primary">Ver en Vans</a></div>
+                </div>
+        </div></div>
+    </div>
+
+</body>
+</html>

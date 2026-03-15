@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKZ ZN | Cultura Sneaker</title>
+
+    <!-- 
+        Importamos fuentes de Google Fonts
+        - 'Oswald': Da un aspecto robusto e impactante para títulos (muy usado en streetwear).
+        - 'Inter': Excelente legibilidad para los párrafos y textos secundarios.
+    -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- 
+        Arquitectura CSS Modular:
+        Separar CSS por responsabilidades es una excelente práctica.
+        1. styles.css: variables, resets, tipografía y estructura visual base.
+        2. animations.css: keyframes, transiciones y efectos visuales.
+        3. responsive.css: media queries para la adaptabilidad a dispositivos móviles.
+    -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ==============================================
+         HEADER / NAVBAR (Encabezado Semántico)
+         ============================================== -->
+    <header class="header">
+        <div class="container header-content">
+            <!-- Logo de la tienda -->
+            <a href="index.html" class="logo">KICKZ<span>ZN</span></a>
+
+            <!-- Menú de navegación principal usando <nav> semántico -->
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="nba.html" class="nav-link">NBA</a></li>
+                    <li><a href="urbano.html" class="nav-link">Urbano</a></li>
+                    <li><a href="coleccion.html" class="nav-link">Colección</a></li>
+                    <li><a href="baratos.html" class="nav-link">Baratos</a></li>
+                    <li><a href="verano.html" class="nav-link">Verano</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==============================================
+         HERO SECTION (Banner Principal)
+         ============================================== -->
+    <!-- Usamos la etiqueta <section> para definir una sección importante de la página -->
+    <section id="hero" class="hero">
+        <!-- Overlay oscuro para darle contraste al texto sobre la imagen de fondo -->
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">PISA FUERTE.<br>VIVE LA <span>CULTURA.</span></h1>
+            <p class="hero-subtitle">Más que un par de zapatillas, es tu identidad en la calle. Descubre exclusividad,
+                historia y el auténtico estilo streetwear.</p>
+            <a href="#catalog" class="btn btn-primary hero-btn">Explorar Catálogo</a>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         CATÁLOGO DE SNEAKERS (Grilla de Productos)
+         ============================================== -->
+    <section id="catalog" class="catalog section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ÚLTIMOS <span>DROPS</span></h2>
+                <p class="section-desc">Selección premium de los modelos más codiciados de esta temporada.</p>
+            </div>
+
+            <!-- Contenedor que usará CSS Grid para distribuir las tarjetas -->
+            <div class="sneaker-grid">
+
+                <!-- Tarjeta 1 -->
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <!-- Imágen de placeholder de Unsplash enfocada en sneakers -->
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop"
+                            alt="Jordan 1 Retro High" class="sneaker-img">
+                        <span class="badge">🔥 Hot</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Jordan 1 Retro High</h3>
+                        <p class="sneaker-desc">El clásico que lo empezó todo. Cuero premium y los legendarios colores
+                            "Bred". Una joya para puristas.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$250.00</span>
+                            <a href="#modal-jordan1" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://sneakersbr.co/wp-content/uploads/2020/02/adidas-yeezy-boost-350-v2-tail-earth-1.jpg"
+                            alt="Yeezy Boost 350 V2" class="sneaker-img">
+                        <span class="badge badge-dark">Limitado</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Yeezy Boost 350 V2</h3>
+                        <p class="sneaker-desc">Comodidad inigualable con tecnología Primeknit y Boost. Estilo
+                            minimalista revolucionario.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$280.00</span>
+                            <a href="#modal-yeezy" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop"
+                            alt="Nike Dunk Low" class="sneaker-img">
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Nike Dunk Low "Panda"</h3>
+                        <p class="sneaker-desc">Diseño monocromático versátil. Silueta icónica del skate que domina el
+                            streetwear actual.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$160.00</span>
+                            <a href="#modal-dunk" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 4 -->
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop"
+                            alt="Air Max 90" class="sneaker-img">
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Nike Air Max 90 Infra</h3>
+                        <p class="sneaker-desc">Cámara de aire visible expuesta y líneas arquitectónicas que definieron
+                            los 90s.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$180.00</span>
+                            <a href="#modal-airmax" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 5 -->
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&w=800&auto=format&fit=crop"
+                            alt="New Balance 550" class="sneaker-img">
+                        <span class="badge">Trending</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">New Balance 550</h3>
+                        <p class="sneaker-desc">Retorno triunfal desde 1989. Estética retro-basketball con confort para
+                            el uso diario.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$140.00</span>
+                            <a href="#modal-nb550" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 6 -->
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?q=80&w=800&auto=format&fit=crop"
+                            alt="Off-White x Nike" class="sneaker-img">
+                        <span class="badge badge-dark">Hype</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Nike Air Force 1 Off-White</h3>
+                        <p class="sneaker-desc">Deconstrucción magistral por Virgil Abloh. Detalles industriales que
+                            elevaron el diseño.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$850.00</span>
+                            <a href="#modal-offwhite" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         SECCIÓN DE CULTURA (Artículo con tipografía grande)
+         ============================================== -->
+    <section id="culture" class="culture section-padding dark-section">
+        <div class="container culture-container">
+            <div class="culture-text">
+                <h2 class="section-title">EL ARTE DEL <span>STREETWEAR</span></h2>
+                <p>La cultura sneaker va mucho más allá de proteger tus pies. Es un movimiento global que entrelaza la
+                    historia del deporte, la música hip-hop y el diseño contemporáneo.</p>
+                <p>Coleccionar sneakers (ser un "sneakerhead") es poseer pedazos de historia. Cada silueta, colorway y
+                    colaboración cuenta cómo una subcultura urbana conquistó las pasarelas de alta costura.</p>
+                <p>En KICKZ ZN curamos los pares que trascienden el tiempo.</p>
+            </div>
+            <div class="culture-image">
+                <!-- Imagen representativa de la cultura urbana usando unboxing o cajas apiladas -->
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=800&auto=format&fit=crop"
+                    alt="Sneaker Culture Unboxing">
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         SECCIÓN DESTACADOS (Sneaker del Mes)
+         ============================================== -->
+    <section id="featured" class="featured section-padding">
+        <div class="container">
+            <div class="featured-wrapper">
+                <div class="featured-content">
+                    <span class="featured-label">EDICIÓN LIMITADA DEL MES</span>
+                    <h2 class="featured-title">KOBE 6 PROTRO "GRINCH"</h2>
+                    <p class="featured-desc">Regresa la "Mamba Mentality". Textura escamosa verde neón simulando a la
+                        serpiente, en uno de los diseños más disruptivos jamás vistos en una cancha de basket.</p>
+                    <button class="btn btn-primary">Ver Detalles deL Drop</button>
+                </div>
+                <div class="featured-image">
+                    <img src="https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=800&auto=format&fit=crop"
+                        alt="Kobe 6 Protro Grinch" class="floating-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         FOOTER (Pie de página semántico)
+         ============================================== -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">KICKZ<span>ZN</span></a>
+                <p>"Caminamos con estilo, dejamos huella"</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#catalog">Lanzamientos</a></li>
+                    <li><a href="#culture">Streetwear</a></li>
+                    <li><a href="#featured">Exclusivos</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Conecta</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-link">IG</a>
+                    <a href="#" class="social-link">X</a>
+                    <a href="#" class="social-link">YTB</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KICKZ ZN. Hecho con pasión por el Frontend y los Sneakers.</p>
+        </div>
+    </footer>
+
+    <!-- ==============================================
+         MODALES CSS (Ventanas de Detalles de Compra)
+         ============================================== -->
+    <!-- Modal 1: Jordan 1 -->
+    <div id="modal-jordan1" class="modal">
+        <div class="modal-content">
+            <a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop"
+                        alt="Jordan 1 Retro High">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Jordan 1 Retro High "Bred"</h3>
+                    <div class="modal-price">$250.00 USD</div>
+                    <p class="modal-desc">
+                        <strong>Lanzamiento:</strong> 1985 (Retro 2016)<br><br>
+                        El par que desafió las reglas de la NBA. Cuero premium rojo y negro vibrante. Una pieza
+                        fundamental en cualquier rotación seria. Viene con cordones extra rojos y negros.
+                    </p>
+                    <div class="buy-options">
+                        <a href="https://stockx.com/" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary">Buscar en StockX</a>
+                        <a href="https://www.nike.com/jordan" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary">Ver en Nike</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Yeezy -->
+    <div id="modal-yeezy" class="modal">
+        <div class="modal-content">
+            <a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="https://sneakersbr.co/wp-content/uploads/2020/02/adidas-yeezy-boost-350-v2-tail-earth-1.jpg"
+                        height="565" alt="Yeezy Boost 350 V2">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Yeezy Boost 350 V2</h3>
+                    <div class="modal-price">$280.00 USD</div>
+                    <p class="modal-desc">
+                        <strong>Lanzamiento:</strong> 2016<br><br>
+                        El pináculo de la comodidad gracias a la suela Boost encapsulada y textura Primeknit que se
+                        ajusta como un calcetín. El par que masificó el hype.
+                    </p>
+                    <div class="buy-options">
+                        <a href="https://stockx.com/" target="_blank" class="btn btn-secondary">Buscar en StockX</a>
+                        <a href="https://www.adidas.com/yeezy" target="_blank" class="btn btn-primary">Ver en Adidas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Dunk Panda -->
+    <div id="modal-dunk" class="modal">
+        <div class="modal-content">
+            <a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop"
+                        alt="Nike Dunk Low">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Nike Dunk Low "Panda"</h3>
+                    <div class="modal-price">$160.00 USD</div>
+                    <p class="modal-desc">
+                        <strong>Lanzamiento:</strong> 2021<br><br>
+                        El sneaker más ubicuo de la década. Bloques de color blanco y negro perfectos para combinar con
+                        cualquier outfit urbano.
+                    </p>
+                    <div class="buy-options">
+                        <a href="https://stockx.com/" target="_blank" class="btn btn-secondary">Buscar en StockX</a>
+                        <a href="https://www.nike.com/dunk" target="_blank" class="btn btn-primary">Ver en Nike</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4: Air Max 90 -->
+    <div id="modal-airmax" class="modal">
+        <div class="modal-content">
+            <a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop"
+                        alt="Air Max 90">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Nike Air Max 90 Infra</h3>
+                    <div class="modal-price">$180.00 USD</div>
+                    <p class="modal-desc">
+                        <strong>Lanzamiento:</strong> 1990<br><br>
+                        Diseñadas por Tinker Hatfield, su silueta robusta y unidad de aire visible marcaron una época de
+                        revolución deportiva y musical en Europa y USA.
+                    </p>
+                    <div class="buy-options">
+                        <a href="https://stockx.com/" target="_blank" class="btn btn-secondary">Buscar en StockX</a>
+                        <a href="https://www.nike.com/air-max" target="_blank" class="btn btn-primary">Ver en Nike</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5: NB 550 -->
+    <div id="modal-nb550" class="modal">
+        <div class="modal-content">
+            <a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&w=800&auto=format&fit=crop"
+                        alt="New Balance 550">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">New Balance 550</h3>
+                    <div class="modal-price">$140.00 USD</div>
+                    <p class="modal-desc">
+                        <strong>Lanzamiento:</strong> 1989 (Revivido 2020)<br><br>
+                        Aime Leon Dore las sacó del baúl de los recuerdos y ahora dominan el espectro "vintage
+                        basketball". Silueta robusta y elegante.
+                    </p>
+                    <div class="buy-options">
+                        <a href="https://stockx.com/" target="_blank" class="btn btn-secondary">Buscar en StockX</a>
+                        <a href="https://www.newbalance.com/" target="_blank" class="btn btn-primary">Ver en New
+                            Balance</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6: Off-White -->
+    <div id="modal-offwhite" class="modal">
+        <div class="modal-content">
+            <a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?q=80&w=800&auto=format&fit=crop"
+                        alt="Off-White x Nike">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Nike Air Force 1 Off-White</h3>
+                    <div class="modal-price">$850.00 USD</div>
+                    <p class="modal-desc">
+                        <strong>Lanzamiento:</strong> 2017<br><br>
+                        El genio Virgil Abloh reinterpretó la zapatilla más icónica de Nike con su filosofía "Ghosting".
+                        Texto "AIR", zip-tie rojas y costuras expuestas.
+                    </p>
+                    <div class="buy-options">
+                        <a href="https://stockx.com/" target="_blank" class="btn btn-secondary">Buscar en StockX</a>
+                        <a href="https://www.goat.com/" target="_blank" class="btn btn-primary">Ver en GOAT</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

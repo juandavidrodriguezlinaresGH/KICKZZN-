@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKZ ZN | Selección Verano</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">KICKZ<span>ZN</span></a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="nba.html" class="nav-link">NBA</a></li>
+                    <li><a href="urbano.html" class="nav-link">Urbano</a></li>
+                    <li><a href="coleccion.html" class="nav-link">Colección</a></li>
+                    <li><a href="baratos.html" class="nav-link">Baratos</a></li>
+                    <li><a href="verano.html" class="nav-link">Verano</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero"
+        style="background-image: url('https://images.unsplash.com/photo-1554568218-0f1715e72254?q=80&w=1600&auto=format&fit=crop');">
+        <div class="hero-overlay" style="background: rgba(0,0,0,0.5);"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">CALOR & <span>FLOW.</span></h1>
+            <p class="hero-subtitle">Máxima transpirabilidad y descanso. La selección para sobrevivir (o disfrutar) el
+                verano sin asfixiar tus pies.</p>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO VERANO -->
+    <section id="catalog" class="catalog section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">SUMMER <span>CHILL</span></h2>
+                <p class="section-desc">Clogs, Slides y Mallas Tejidas.</p>
+            </div>
+
+            <div class="sneaker-grid">
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://trilogymerchph.com/cdn/shop/products/IMG_20220927_232925-01_1024x1024@2x.jpg?v=1664293039"
+                            alt="Yeezy Slides" class="sneaker-img">
+                        <span class="badge">Trending</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Yeezy Slides "Bone"</h3>
+                        <p class="sneaker-desc">La evolución de la sandalia. Goma EVA ultra cómoda para la alberca o
+                            descansar en casa.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$70.00</span>
+                            <a href="#modal-yeezyslide" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <!-- Usar placeholder green -->
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop"
+                            alt="Salehe Bembury Crocs" class="sneaker-img">
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Crocs Pollex Salehe Bembury</h3>
+                        <p class="sneaker-desc">El diseño inspirado en huellas dactilares. Clogs altamente ventilados
+                            que revolucionaron Instagram.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$85.00</span>
+                            <a href="#modal-crocs" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop"
+                            alt="Nike Presto" class="sneaker-img">
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Nike Air Presto</h3>
+                        <p class="sneaker-desc">"La camiseta para tus pies". Tallas como playeras (S, M, L) en malla
+                            ultra fina de los 2000s.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$130.00</span>
+                            <a href="#modal-presto" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand"><a href="index.html" class="logo">KICKZ<span>ZN</span></a></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KICKZ ZN.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODALES VERANO -->
+    <div id="modal-yeezyslide" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image"><img
+                        src="https://trilogymerchph.com/cdn/shop/products/IMG_20220927_232925-01_1024x1024@2x.jpg?v=1664293039"
+                        height="550" width="800">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Yeezy Slides "Bone"</h3>
+                    <div class="modal-price">$70.00 USD (Retail)</div>
+                    <p class="modal-desc">Una estructura de espuma de una sola pieza. Minimalismo puro y confort similar
+                        a caminar entre nubes.</p>
+                    <div class="buy-options"><a href="https://stockx.com/" target="_blank"
+                            class="btn btn-secondary">StockX</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-crocs" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image"><img
+                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Salehe Bembury Pollex Clog</h3>
+                    <div class="modal-price">$85.00 USD</div>
+                    <p class="modal-desc">Con agujeros en las zonas de mayor transpiración basados directamente en el
+                        mapa térmico de un pie biológico.</p>
+                    <div class="buy-options"><a href="https://stockx.com/" target="_blank"
+                            class="btn btn-secondary">StockX</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-presto" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image"><img
+                        src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Nike Air Presto</h3>
+                    <div class="modal-price">$130.00 USD</div>
+                    <p class="modal-desc">Ligereza y elasticidad total. Cuenta con una jaula de TPU en el mediopié para
+                        evitar que resbales lateralmente.</p>
+                    <div class="buy-options"><a href="https://www.nike.com/" target="_blank" class="btn btn-primary">Ver
+                            Oficial</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

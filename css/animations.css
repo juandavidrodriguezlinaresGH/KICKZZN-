@@ -1,0 +1,135 @@
+/* 
+  ==============================================================
+  ANIMATIONS.CSS - Transiciones, Hover Effects y Keyframes
+  ============================================================== 
+*/
+
+/* 
+  Transiciones Globales
+  - Se declara transiciones suaves para elementos interactivos
+  - 'transition: all' permite que los cambios de color, fondo o transformación sean graduales.
+*/
+a, button, .btn {
+  transition: all 0.3s ease-in-out;
+}
+
+/* 
+  Efectos Hover en Botones y Links
+  - El fondo y color cambian ligeramente al pasar el mouse.
+  - transform: translateY(-3px) crea un pequeño efecto de levitación.
+*/
+.nav-link:hover {
+  color: var(--accent-color);
+}
+
+.nav-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent-color);
+  transition: width 0.3s ease;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+.nav-link:hover::after {
+  width: 100%; /* Subrayado animado en los enlaces de navegación */
+}
+
+.btn-primary:hover {
+  background-color: #d13000;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 60, 0, 0.4);
+}
+
+.btn-secondary:hover {
+  background-color: var(--accent-color);
+  transform: translateY(-3px);
+}
+
+.social-link:hover {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+  transform: translateY(-3px);
+}
+
+/* 
+  Animación de las Tarjetas (Card Hover Lift)
+  - Levantamos la tarjeta entera -10px en el eje Y.
+  - Aumentamos la sombra para simular cercanía o "pop-out".
+*/
+.sneaker-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.sneaker-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Efecto de zoom leve en la imagen de la tarjeta al hacer hover a la tarjeta completa */
+.sneaker-card .sneaker-img {
+  transition: transform 0.5s ease;
+}
+
+.sneaker-card:hover .sneaker-img {
+  transform: scale(1.08); /* Zoom sutil interno */
+}
+
+/* 
+  KEYFRAMES (Animaciones Complejas)
+  - @keyframes define el comportamiento paso a paso de una animación.
+*/
+
+/* Fade In Slide Up para el texto del Hero Section */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Aplicando fadeInUp al contenido principal */
+.hero-content h1 {
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+.hero-content p {
+  opacity: 0;
+  /* El retraso de 0.3s hace que el subtítulo aparezca después del título, dando ritmo (stagger) */
+  animation: fadeInUp 1s ease-out 0.3s forwards;
+}
+
+.hero-btn {
+  opacity: 0;
+  animation: fadeInUp 1s ease-out 0.6s forwards;
+}
+
+/* 
+  Animación 'Floating' para destacar un elemento.
+  - Va arriba y abajo de manera fluida (ease-in-out) infinitamente.
+*/
+@keyframes floatAnimation {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+.floating-img {
+  animation: floatAnimation 4s ease-in-out infinite;
+}
+
+/* 
+  Aparición de entrada global (fade-in) para secciones.
+  - Para animaciones atadas al scroll (AOS) se suele usar JS,
+  pero con CSS podemos hacer un fadeIn inicial al cargar la página.
+*/
+.catalog, .culture, .featured {
+  animation: fadeInUp 1.2s ease-out forwards;
+}

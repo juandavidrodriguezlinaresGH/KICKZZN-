@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKZ ZN | De Colección</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">KICKZ<span>ZN</span></a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="nba.html" class="nav-link">NBA</a></li>
+                    <li><a href="urbano.html" class="nav-link">Urbano</a></li>
+                    <li><a href="coleccion.html" class="nav-link">Colección</a></li>
+                    <li><a href="baratos.html" class="nav-link">Baratos</a></li>
+                    <li><a href="verano.html" class="nav-link">Verano</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero"
+        style="background-image: url('https://images.unsplash.com/photo-1605348532760-6753d2c43329?q=80&w=1600&auto=format&fit=crop');">
+        <div class="hero-overlay" style="background: rgba(0,0,0,0.8);"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">GRAILS Y <span>HYPE.</span></h1>
+            <p class="hero-subtitle">Los "Santos Griales" del mercado. Pares extremadamente escasos que invierten las
+                leyes de la economía.</p>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO COLECCIÓN -->
+    <section id="catalog" class="catalog section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">EXCLUSIVE <span>VAULT</span></h2>
+                <p class="section-desc">Pares que requieren presupuesto, paciencia y conexiones.</p>
+            </div>
+
+            <div class="sneaker-grid">
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <!-- Usar placeholder premium Unsplash -->
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop"
+                            alt="Jordan 1 Travis Scott" class="sneaker-img">
+                        <span class="badge badge-dark">GRAIL</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Jordan 1 Travis Scott "Mocha"</h3>
+                        <p class="sneaker-desc">El Swoosh invertido que deconstruyó todo. Colores tierra de Cactus Jack
+                            con ante premium.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$1,300.00</span>
+                            <a href="#modal-travis" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop"
+                            alt="Dior x Jordan" class="sneaker-img">
+                        <span class="badge badge-dark">Luxury</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Air Jordan 1 High x Dior</h3>
+                        <p class="sneaker-desc">La alta costura parisina se une al baloncesto de calle en cuero italiano
+                            hecho a mano.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$7,500.00</span>
+                            <a href="#modal-dior" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="sneaker-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://www.sneakerfiles.com/wp-content/uploads/2017/07/air-jordan-1-off-white-18.jpg"
+                            alt="Off-White Chicago" class="sneaker-img">
+                        <span class="badge">Ten Collection</span>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="sneaker-name">Jordan 1 Off-White "Chicago"</h3>
+                        <p class="sneaker-desc">La pieza central de la colección "The Ten" por Virgil. Literalmente una
+                            obra de arte.</p>
+                        <div class="card-footer">
+                            <span class="sneaker-price">$4,200.00</span>
+                            <a href="#modal-owchicago" class="btn btn-secondary">Comprar</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand"><a href="index.html" class="logo">KICKZ<span>ZN</span></a></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KICKZ ZN.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODALES COLECCIÓN -->
+    <div id="modal-travis" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image"><img
+                        src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Cactus Jack Jordan 1 High</h3>
+                    <div class="modal-price">$1,300.00 USD</div>
+                    <p class="modal-desc">Solo lo top de lo top. Incluye caja especial rosa de Cactus Jack, cordones
+                        rosas encerados para el contraste y un stash pocket escondido en el talón.</p>
+                    <div class="buy-options"><a href="https://stockx.com/" target="_blank"
+                            class="btn btn-secondary">Buscar Talla</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-dior" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image"><img
+                        src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=800&auto=format&fit=crop">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Air Jordan 1 Dior</h3>
+                    <div class="modal-price">$7,500.00 USD</div>
+                    <p class="modal-desc">Numerados individualmente de 1 a 8,500 pares en el mundo. El monograma Oblique
+                        de Dior grabado en los swooshes define esta reliquia.</p>
+                    <div class="buy-options"><a href="https://stockx.com/" target="_blank"
+                            class="btn btn-secondary">Comprar Oferta (GOAT)</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-owchicago" class="modal">
+        <div class="modal-content"><a href="#catalog" class="close-modal">&times;</a>
+            <div class="modal-body">
+                <div class="modal-image"><img
+                        src="https://www.sneakerfiles.com/wp-content/uploads/2017/07/air-jordan-1-off-white-18.jpg"
+                        height="540">
+                </div>
+                <div class="modal-info">
+                    <h3 class="modal-title">Off-White Jordan 1 Chicago</h3>
+                    <div class="modal-price">$4,200.00 USD</div>
+                    <p class="modal-desc">Una pieza de museo. Letras helvéticas marcando el diseño y el infame zip-tie
+                        que la gente jamás remueve.</p>
+                    <div class="buy-options"><a href="https://stockx.com/" target="_blank"
+                            class="btn btn-secondary">Buscar en FlightClub</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
